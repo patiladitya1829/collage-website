@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>_Practical No 23</title>
+   
+    <link rel="stylesheet" href="stylepr23.css">
+</head>
+<body>
+    <div class="page1">
+  <div class="header"> 
+    <div class="splogo"> 
+        <img src="./image/sp logo.png" alt="Sandip Faundation logo">
+    </div>
+    <div class="clgname"> 
+        <h5> Sandip foundation</h5>
+        <h2>Sandip Polytechnic</h2>
+        <h6> At Post Mahiravani, Trimbak Road, Nashik – 422 213</h6>
+     </div>
+    <div class="sflogo"> 
+         <img src="./image/sf logo.png" alt="Sandip Faundation logo">
+    </div>
+    </div>
+    
+     <div class="Navbar"> 
+        <div class="co bx"> 
+        <a href="https://sp.sandipfoundation.org/computer-engineering/">Computer Engineering</a>
+         </div>
+         <div class="ce bx"> 
+      <a href="https://sp.sandipfoundation.org/civil-engineering/">Civil Engineering</a>
+      </div>
+      <div class="ee bx"> 
+       <a href="https://sp.sandipfoundation.org/electrical-engineering/">Electrical Engineering</a>
+       </div>
+       <div class="me bx"> 
+      <a href="https://sp.sandipfoundation.org/mechanical-engineering/">Mechanical Engineering</a>
+      </div>
+      <div class="ai bx"> 
+       <a href="https://sp.sandipfoundation.org/artificial-intelligence-and-machine-learning/">Artificial Intelligence</a>
+       </div>
+        </div>
+        <div class="mainbox">
+            <div class="clgtext">
+            <h3> VISION AND MISSION <h3>
+            <h3 style="color:red";> VISION AND MISSION OF THE INSTITUTE </h3>
+            <h3 style="color:red";> VISION </h3>
+            <p>To produce skilled technocrats for serving industry,
+             society and pursue higher education.</p>
+             <h3 style="color:red";> MISSION </h3>
+             <p>
+             <b> M1: </b> To provide state-of-the-art infrastructure,
+             qualified and competent teaching faculty.
+             </p>
+             <p>
+             <b> M2: </b> To provide industry–institute interaction,
+             employability enhancement and higher education.
+             </p>
+             <p>
+             <b> M3: </b> To provide platform for deveslopment of professional,
+             social skills and lifelong learning.
+             </p>
+        </div>
+        <div class="clgimg">
+            <img src="./image/spimg.jpg" alt="Sandip Polytechnic image">
+        </div>
+        </div>
+   </div>
+</body>
+</html>
+
